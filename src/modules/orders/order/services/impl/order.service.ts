@@ -19,7 +19,6 @@ import { PageMetaDto } from 'src/common/dto/page-meta.dto';
 import { UpdateOrderDto } from '../../domain/dtos/update-order.dto';
 import { EmployeeService } from 'src/modules/users/services/employee.service';
 import { toPublicUser } from 'src/modules/users/dto/user.dto';
-import { IProductSerialService } from 'src/modules/inventories/inventory/services/product-serial.service.interface';
 
 @Injectable()
 export class OrderService implements IOrderService {
@@ -29,8 +28,6 @@ export class OrderService implements IOrderService {
     @InjectRepository(OrderDetailEntity)
     private readonly orderDetailRepository: Repository<OrderDetailEntity>,
     private readonly employeeService: EmployeeService,
-    @Inject('IProductSerialService')
-    private readonly productSerialService: IProductSerialService,
   ) {}
 
   async getAllWithPagination(
@@ -143,7 +140,6 @@ export class OrderService implements IOrderService {
         productSerial: {
           id: detail.productSerial.id,
           serialNumber: detail.productSerial.serialNumber,
-          dateManufactured: detail.productSerial.dateManufactured,
         },
         unitPrice: detail.unitPrice,
         tax: detail.tax,

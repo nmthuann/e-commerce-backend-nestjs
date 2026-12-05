@@ -9,9 +9,9 @@ import {
   Query,
 } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { Roles } from 'src/common/decorators/roles.decorator';
+import { Roles } from 'src/decorators/roles.decorator';
 import { PageDto } from 'src/common/dto/page.dto';
-import { Role } from 'src/common/enums/role.enum';
+import { Role } from 'src/constants/enums/role.enum';
 import {
   CreateEmployeeDto,
   GetEmployeesQueryDto,

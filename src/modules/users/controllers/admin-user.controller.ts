@@ -8,10 +8,10 @@ import {
   Query,
 } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { CurrentUser } from 'src/common/decorators/current-user.decorator';
-import { Positions, Roles } from 'src/common/decorators/roles.decorator';
+import { CurrentUser } from 'src/decorators/current-user.decorator';
+import { Positions, Roles } from 'src/decorators/roles.decorator';
 import { PageDto } from 'src/common/dto/page.dto';
-import { Position, Role } from 'src/common/enums/role.enum';
+import { Position, Role } from 'src/constants/enums/role.enum';
 import { GetUsersQueryDto, UpdateUserStatusDto } from '../dto/user.dto';
 import { UserEntity } from '../entities/user.entity';
 import { UserService } from '../services/user.service';

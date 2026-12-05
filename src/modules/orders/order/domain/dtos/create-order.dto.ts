@@ -1,5 +1,5 @@
-import { OrderStatus } from 'src/common/enums/order-status.enum'
-import { CreateOrderDetailDto } from './create-order-detail.dto'
+import { OrderStatus } from 'src/constants/enums/order-status.enum';
+import { CreateOrderDetailDto } from './create-order-detail.dto';
 
 // export class CreateOrderDto {
 //   orderType: boolean // true: online, false: offline
@@ -14,12 +14,12 @@ import { CreateOrderDetailDto } from './create-order-detail.dto'
 // }
 
 export class CreateOrderDto {
-  status: OrderStatus
-  orderType: boolean
-  shippingAddress: string
-  contactPhone: string
-  shippingMethod: string
-  paymentMethod: string
-  note: string
-  orderDetails: CreateOrderDetailDto[]
+  status: OrderStatus;
+  orderType: boolean;
+  shippingAddress: string;
+  contactPhone: string;
+  shippingMethod: string;
+  paymentMethod: string;
+  note: string;
+  orderDetails: CreateOrderDetailDto[];
 }

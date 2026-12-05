@@ -4,6 +4,7 @@ import { AppDataSource } from '../datasource'
 import { adminSeeder } from './admin.seed'
 import { catalogSeeder } from './catalog.seed'
 import { positionsSeeder } from './positions.seed'
+import { supplierSeeder } from './supplier.seed'
 
 export type Seeder = {
   name: string
@@ -12,7 +13,7 @@ export type Seeder = {
 
 // Thêm seeder theo thứ tự phụ thuộc.
 // Mỗi seeder phải idempotent: chạy lại nhiều lần không sinh dữ liệu trùng.
-const seeders: Seeder[] = [positionsSeeder, adminSeeder, catalogSeeder]
+const seeders: Seeder[] = [positionsSeeder, adminSeeder, catalogSeeder, supplierSeeder]
 
 async function runSeeds() {
   const logger = new Logger('Seed')

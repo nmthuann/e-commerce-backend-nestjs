@@ -1,6 +1,6 @@
 import { Entity, PrimaryGeneratedColumn, Column, ManyToOne, JoinColumn } from 'typeorm'
 import { InvoiceEntity } from './invoice.entity'
-import { ProductSerialEntity } from 'src/modules/inventories/inventory/domain/entities/product-serial.entity'
+import { ProductSerialEntity } from 'src/modules/inventory/entities/product-serial.entity'
 
 @Entity({ name: 'warranties' })
 export class WarrantyEntity {

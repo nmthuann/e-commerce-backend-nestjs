@@ -48,17 +48,18 @@ src/
 │  ├─ datasource.ts             # giữ tên file hiện có; dùng chung cho app + TypeORM CLI
 │  ├─ migrations/
 │  └─ seeds/                    # admin, positions, brand/category/product mẫu
-├─ common/
-│  ├─ decorators/               # @Public, @Roles, @Positions, @CurrentUser
-│  ├─ middlewares/              # request-id, logger, auth-context (parse token mềm)
-│  ├─ guards/                   # auth.guard, roles.guard
-│  ├─ interceptors/             # transform (envelope response)
-│  ├─ filters/                  # all-exceptions.filter (HttpException + QueryFailedError)
+├─ decorators/                 # @Public, @Roles, @Positions, @CurrentUser
+├─ middlewares/                # request-id, logger, auth-context (parse token mềm)
+├─ guards/                     # auth.guard, roles.guard
+├─ interceptors/               # transform (envelope response)
+├─ filters/                    # all-exceptions.filter (HttpException + QueryFailedError)
+├─ constants/
+│  ├─ enums/                    # errors, role/position, order-status, serial-status, purchase-order-status…
+│  └─ types/                    # jwt-payload, auth-request, attribute
+├─ common/                     # code dùng chung không thuộc request lifecycle
 │  ├─ dto/                      # pagination (page-options, page-meta, page)
-│  ├─ enums/                    # role, position, order-status, payment, serial-status…
 │  ├─ entities/base.entity.ts
-│  ├─ types/                    # jwt-payload, auth-request
-│  └─ utils/                    # password, slug, decimal.transformer
+│  └─ utils/                    # password, slug, decimal.transformer, code (mã chứng từ), map
 └─ modules/                     # mỗi domain = 1 Nest module, chia theo 3 lớp (mục 2.2)
    ├─ auth/                     # register, login, refresh, logout
    ├─ users/                    # users, employees, positions
@@ -90,12 +91,12 @@ Controller  ──▶  Service  ──▶  Entity / Repository (TypeORM)  ──
 | Lớp | Thư mục | Trách nhiệm | Không làm |
 |---|---|---|---|
 | Trình bày | `controllers/` | Khai báo route, nhận / trả DTO, gắn decorator phân quyền (`@Public`, `@Roles`, `@Positions`), pipe (`ParseIntPipe`…), lấy user hiện tại (`@CurrentUser`), Swagger (`@ApiTags`) | Không chứa nghiệp vụ, không gọi repository |
-| Nghiệp vụ | `services/` | Quy tắc nghiệp vụ, kiểm tra ràng buộc, transaction (`dataSource.transaction`), ném `HttpException` có thông báo từ `common/enums/errors.enum.ts` | Không đọc `req` / `res` |
+| Nghiệp vụ | `services/` | Quy tắc nghiệp vụ, kiểm tra ràng buộc, transaction (`dataSource.transaction`), ném `HttpException` có thông báo từ `constants/enums/errors.enum.ts` | Không đọc `req` / `res` |
 | Dữ liệu | `entities/` (+ `Repository<T>` inject bằng `@InjectRepository`) | Ánh xạ bảng, cột, quan hệ, index; truy vấn đọc phức tạp dùng QueryBuilder / SQL tham số hóa trong service | Không chứa nghiệp vụ |
 
 - **DTO** (`dto/`) là hợp đồng giữa các lớp: DTO request có `class-validator` (ValidationPipe kiểm ở lớp trình bày), DTO response mô tả dữ liệu trả về cho Swagger.
 - **Giữa các domain**: chỉ gọi qua service được `exports` trong module (vd `UserService`, `EmployeeService`, `ProductSkuService`, `PriceService`); entity của domain khác chỉ dùng để khai báo quan hệ TypeORM.
-- **Cross-cutting** (`common/`): middleware, guard, interceptor, filter, decorator dùng chung — xem mục 2.3.
+- **Cross-cutting** (`src/decorators`, `src/middlewares`, `src/guards`, `src/interceptors`, `src/filters`): thành phần của request lifecycle dùng chung — xem mục 2.3. Hằng số và kiểu dùng chung ở `src/constants/{enums,types}`; `src/common/` giữ dto, entity gốc, util.
 
 ### 2.3 Request lifecycle (theo docs NestJS)
 
