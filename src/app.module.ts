@@ -14,7 +14,7 @@ import { RequestIdMiddleware } from './common/middlewares/request-id.middleware'
 import { validateEnv } from './config/env.validation'
 import { typeOrmConfigFactory } from './config/typeorm.config'
 import { AuthModule } from './modules/auth/auth.module'
-import { InventoriesModule } from './modules/inventories/inventories.module'
+import { InventoryModule } from './modules/inventory/inventory.module'
 import { OrdersModule } from './modules/orders/orders.module'
 import { ProductsModule } from './modules/products/products.module'
 import { UsersModule } from './modules/users/users.module'
@@ -28,7 +28,7 @@ import { UsersModule } from './modules/users/users.module'
     UsersModule,
     OrdersModule,
     ProductsModule,
-    InventoriesModule
+    InventoryModule
   ],
   controllers: [AppController],
   providers: [

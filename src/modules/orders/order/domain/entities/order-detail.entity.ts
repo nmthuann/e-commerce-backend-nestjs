@@ -1,6 +1,6 @@
 import { Entity, Column, ManyToOne, JoinColumn, PrimaryColumn, OneToOne } from 'typeorm'
 import { OrderEntity } from './order.entity'
-import { ProductSerialEntity } from 'src/modules/inventories/inventory/domain/entities/product-serial.entity'
+import { ProductSerialEntity } from 'src/modules/inventory/entities/product-serial.entity'
 
 @Entity({ name: 'order_details' })
 export class OrderDetailEntity {

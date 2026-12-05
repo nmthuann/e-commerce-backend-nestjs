@@ -1,7 +1,6 @@
-import { ProductSerialDto } from 'src/modules/inventories/inventory/domain/dtos/product-serial.dto'
-
+// TODO(P5): viết lại theo thiết kế order mới
 export class OrderDetailDto {
-  productSerial: Omit<ProductSerialDto, 'sku'>
+  productSerial: { id: string; serialNumber: string }
   unitPrice: number
   tax: number
 }

@@ -79,6 +79,23 @@ export enum ProductError {
   PRICE_RANGE_INVALID = 'minPrice phải nhỏ hơn hoặc bằng maxPrice.'
 }
 
+export enum InventoryError {
+  SUPPLIER_NOT_FOUND = 'Không tìm thấy nhà cung cấp.',
+  SUPPLIER_INACTIVE = 'Nhà cung cấp đã ngừng hợp tác.',
+  PURCHASE_ORDER_NOT_FOUND = 'Không tìm thấy đơn đặt hàng.',
+  PURCHASE_ORDER_NOT_DRAFT = 'Chỉ sửa / xác nhận được đơn đặt hàng ở trạng thái DRAFT.',
+  PURCHASE_ORDER_NOT_CANCELLABLE = 'Chỉ hủy được đơn đặt hàng ở trạng thái DRAFT hoặc ORDERED (chưa nhập hàng).',
+  PURCHASE_ORDER_NOT_RECEIVABLE = 'Chỉ lập phiếu nhập cho đơn đặt hàng ở trạng thái ORDERED hoặc PARTIAL.',
+  DUPLICATE_SKU = 'Một SKU chỉ được xuất hiện 1 lần',
+  SKU_NOT_FOUND = 'SKU không tồn tại',
+  SKU_NOT_IN_PURCHASE_ORDER = 'SKU không có trong đơn đặt hàng',
+  EXCEEDS_ORDERED_QUANTITY = 'Số serial nhập vượt số lượng đặt',
+  DUPLICATE_SERIAL_IN_REQUEST = 'Serial bị lặp trong phiếu nhập',
+  SERIAL_ALREADY_EXISTS = 'Serial đã tồn tại trong kho',
+  WAREHOUSE_RECEIPT_NOT_FOUND = 'Không tìm thấy phiếu nhập.',
+  SERIAL_NOT_FOUND = 'Không tìm thấy serial.'
+}
+
 export enum OrderError {
   CREATE_ORDER_ONLINE_ERROR = 'Tạo đơn hàng online thất bại.',
   CREATE_ORDER_OFFLINE_ERROR = 'Tạo đơn hàng offline thất bại.',
