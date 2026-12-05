@@ -1,8 +1,8 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectDataSource, InjectRepository } from '@nestjs/typeorm';
 import { DataSource, EntityManager, In, Repository } from 'typeorm';
-import { ProductError } from 'src/common/enums/errors.enum';
-import { SerialStatus } from 'src/common/enums/serial-status.enum';
+import { ProductError } from 'src/constants/enums/errors.enum';
+import { SerialStatus } from 'src/constants/enums/serial-status.enum';
 import {
   CreateSkuDto,
   SkuDetailDto,

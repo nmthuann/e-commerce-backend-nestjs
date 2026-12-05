@@ -1,4 +1,4 @@
-import { Position } from 'src/common/enums/role.enum';
+import { Position } from 'src/constants/enums/role.enum';
 import { PositionEntity } from 'src/modules/users/entities/position.entity';
 import type { Seeder } from './run-seed';
 

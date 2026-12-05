@@ -11,7 +11,7 @@ import {
   ValidateNested,
 } from 'class-validator';
 import { PageOptionsDto } from 'src/common/dto/page-options.dto';
-import { SerialStatus } from 'src/common/enums/serial-status.enum';
+import { SerialStatus } from 'src/constants/enums/serial-status.enum';
 import { PublicUserDto } from 'src/modules/users/dto/user.dto';
 import { CodeRefDto, RefDto, SkuRefDto } from './purchase-order.dto';
 

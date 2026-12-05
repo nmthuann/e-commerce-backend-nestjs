@@ -11,10 +11,10 @@ import {
   Query,
 } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { CurrentUser } from 'src/common/decorators/current-user.decorator';
-import { Positions } from 'src/common/decorators/roles.decorator';
+import { CurrentUser } from 'src/decorators/current-user.decorator';
+import { Positions } from 'src/decorators/roles.decorator';
 import { PageDto } from 'src/common/dto/page.dto';
-import { Position } from 'src/common/enums/role.enum';
+import { Position } from 'src/constants/enums/role.enum';
 import {
   CreatePurchaseOrderDto,
   GetPurchaseOrdersQueryDto,

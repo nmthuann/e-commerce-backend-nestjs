@@ -7,10 +7,10 @@ import {
 import { ConfigService } from '@nestjs/config';
 import { JwtService } from '@nestjs/jwt';
 import { createHash, randomUUID, timingSafeEqual } from 'crypto';
-import { AuthError, UserError } from 'src/common/enums/errors.enum';
-import { Role } from 'src/common/enums/role.enum';
-import { UserStatus } from 'src/common/enums/user-status.enum';
-import { JwtPayload } from 'src/common/types/jwt-payload.type';
+import { AuthError, UserError } from 'src/constants/enums/errors.enum';
+import { Role } from 'src/constants/enums/role.enum';
+import { UserStatus } from 'src/constants/enums/user-status.enum';
+import { JwtPayload } from 'src/constants/types/jwt-payload.type';
 import { comparePassword, hashPassword } from 'src/common/utils/password.util';
 import { EnvironmentVariables } from 'src/config/env.validation';
 import { UserEntity } from 'src/modules/users/entities/user.entity';

@@ -1,6 +1,6 @@
 import { Logger } from '@nestjs/common';
-import { Role } from 'src/common/enums/role.enum';
-import { UserStatus } from 'src/common/enums/user-status.enum';
+import { Role } from 'src/constants/enums/role.enum';
+import { UserStatus } from 'src/constants/enums/user-status.enum';
 import {
   hashPassword,
   PASSWORD_MAX_LENGTH,

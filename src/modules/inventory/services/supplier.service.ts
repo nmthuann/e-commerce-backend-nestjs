@@ -1,7 +1,7 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { InventoryError } from 'src/common/enums/errors.enum';
+import { InventoryError } from 'src/constants/enums/errors.enum';
 import {
   CreateSupplierDto,
   GetSuppliersQueryDto,

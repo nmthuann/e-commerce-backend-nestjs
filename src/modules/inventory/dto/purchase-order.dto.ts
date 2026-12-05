@@ -12,7 +12,7 @@ import {
   ValidateNested,
 } from 'class-validator';
 import { PageOptionsDto } from 'src/common/dto/page-options.dto';
-import { PurchaseOrderStatus } from 'src/common/enums/purchase-order-status.enum';
+import { PurchaseOrderStatus } from 'src/constants/enums/purchase-order-status.enum';
 import { PublicUserDto } from 'src/modules/users/dto/user.dto';
 
 export class PurchaseOrderItemDto {

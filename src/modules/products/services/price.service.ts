@@ -5,7 +5,7 @@ import {
 } from '@nestjs/common';
 import { InjectDataSource, InjectRepository } from '@nestjs/typeorm';
 import { DataSource, EntityManager, Repository } from 'typeorm';
-import { ProductError } from 'src/common/enums/errors.enum';
+import { ProductError } from 'src/constants/enums/errors.enum';
 import { UserEntity } from 'src/modules/users/entities/user.entity';
 import { toPublicUser } from 'src/modules/users/dto/user.dto';
 import {

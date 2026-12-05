@@ -8,7 +8,7 @@ import {
   PrimaryGeneratedColumn,
 } from 'typeorm';
 import { BaseEntity } from 'src/common/entities/base.entity';
-import { SerialStatus } from 'src/common/enums/serial-status.enum';
+import { SerialStatus } from 'src/constants/enums/serial-status.enum';
 import { decimalTransformer } from 'src/common/utils/decimal.transformer';
 import { OrderDetailEntity } from 'src/modules/orders/order/domain/entities/order-detail.entity';
 import { ProductSkuEntity } from 'src/modules/products/entities/product-sku.entity';

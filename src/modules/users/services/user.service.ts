@@ -8,8 +8,8 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { EntityManager, Repository } from 'typeorm';
 import { PageMetaDto } from 'src/common/dto/page-meta.dto';
 import { PageDto } from 'src/common/dto/page.dto';
-import { AuthError, UserError } from 'src/common/enums/errors.enum';
-import { UserStatus } from 'src/common/enums/user-status.enum';
+import { AuthError, UserError } from 'src/constants/enums/errors.enum';
+import { UserStatus } from 'src/constants/enums/user-status.enum';
 import { comparePassword, hashPassword } from 'src/common/utils/password.util';
 import {
   ChangePasswordDto,

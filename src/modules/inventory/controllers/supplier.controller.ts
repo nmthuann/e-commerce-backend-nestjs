@@ -12,8 +12,8 @@ import {
   Query,
 } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { Positions } from 'src/common/decorators/roles.decorator';
-import { Position } from 'src/common/enums/role.enum';
+import { Positions } from 'src/decorators/roles.decorator';
+import { Position } from 'src/constants/enums/role.enum';
 import {
   CreateSupplierDto,
   GetSuppliersQueryDto,

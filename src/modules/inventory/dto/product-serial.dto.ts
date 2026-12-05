@@ -1,7 +1,7 @@
 import { Transform, Type } from 'class-transformer';
 import { IsEnum, IsInt, IsOptional, IsString, Min } from 'class-validator';
 import { PageOptionsDto } from 'src/common/dto/page-options.dto';
-import { SerialStatus } from 'src/common/enums/serial-status.enum';
+import { SerialStatus } from 'src/constants/enums/serial-status.enum';
 import { CodeRefDto, RefDto, SkuRefDto } from './purchase-order.dto';
 import { normalizeSerial } from './warehouse-receipt.dto';
 

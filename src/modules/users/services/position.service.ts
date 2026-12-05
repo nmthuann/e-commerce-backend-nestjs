@@ -1,7 +1,7 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { UserError } from 'src/common/enums/errors.enum';
+import { UserError } from 'src/constants/enums/errors.enum';
 import { CreatePositionDto, UpdatePositionDto } from '../dto/position.dto';
 import { PositionEntity } from '../entities/position.entity';
 

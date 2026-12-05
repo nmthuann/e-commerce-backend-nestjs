@@ -1,8 +1,8 @@
 import { Controller, Get, Param, Query } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { Positions } from 'src/common/decorators/roles.decorator';
+import { Positions } from 'src/decorators/roles.decorator';
 import { PageDto } from 'src/common/dto/page.dto';
-import { Position } from 'src/common/enums/role.enum';
+import { Position } from 'src/constants/enums/role.enum';
 import {
   GetInventoryQueryDto,
   GetSerialsQueryDto,

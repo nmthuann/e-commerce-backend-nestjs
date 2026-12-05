@@ -3,8 +3,8 @@ import { InjectDataSource, InjectRepository } from '@nestjs/typeorm';
 import { DataSource, Repository, SelectQueryBuilder } from 'typeorm';
 import { PageMetaDto } from 'src/common/dto/page-meta.dto';
 import { PageDto } from 'src/common/dto/page.dto';
-import { InventoryError } from 'src/common/enums/errors.enum';
-import { SerialStatus } from 'src/common/enums/serial-status.enum';
+import { InventoryError } from 'src/constants/enums/errors.enum';
+import { SerialStatus } from 'src/constants/enums/serial-status.enum';
 import {
   GetInventoryQueryDto,
   GetSerialsQueryDto,

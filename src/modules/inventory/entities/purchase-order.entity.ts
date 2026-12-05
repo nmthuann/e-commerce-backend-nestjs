@@ -7,7 +7,7 @@ import {
   PrimaryGeneratedColumn,
 } from 'typeorm';
 import { BaseEntity } from 'src/common/entities/base.entity';
-import { PurchaseOrderStatus } from 'src/common/enums/purchase-order-status.enum';
+import { PurchaseOrderStatus } from 'src/constants/enums/purchase-order-status.enum';
 import { UserEntity } from 'src/modules/users/entities/user.entity';
 import { PurchaseOrderDetailEntity } from './purchase-order-detail.entity';
 import { SupplierEntity } from './supplier.entity';

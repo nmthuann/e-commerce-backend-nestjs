@@ -11,12 +11,9 @@ import {
   Post,
 } from '@nestjs/common';
 import { ApiTags } from '@nestjs/swagger';
-import { Roles } from 'src/common/decorators/roles.decorator';
-import { Role } from 'src/common/enums/role.enum';
-import {
-  CreatePositionDto,
-  UpdatePositionDto,
-} from '../dto/position.dto';
+import { Roles } from 'src/decorators/roles.decorator';
+import { Role } from 'src/constants/enums/role.enum';
+import { CreatePositionDto, UpdatePositionDto } from '../dto/position.dto';
 import { PositionEntity } from '../entities/position.entity';
 import { PositionService } from '../services/position.service';
 
